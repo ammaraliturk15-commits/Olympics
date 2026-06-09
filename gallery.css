@@ -1,0 +1,616 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+
+/* Navbar */
+.navbar{
+    padding: 18px 0;
+    border-top: 2px solid #1f2937;
+  background: rgba(255,255,255,0.90);
+
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    border-bottom: 1px solid rgba(0,0,0,0.08);
+
+    z-index: 1000;
+}
+
+/* Logo */
+.navbar-brand{
+    font-family: "Anton", sans-serif;
+    font-size: 34px;
+    color: #0f172a !important;
+    letter-spacing: 1px;
+}
+
+/* Nav Links */
+.navbar-nav .nav-link{
+    position: relative;
+    color: #6b7280 !important;
+    font-family: "Inter", sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin: 0 12px;
+    padding-bottom: 8px;
+    transition: 0.3s ease;
+}
+
+/* Active Link */
+.navbar-nav .nav-link.active{
+    color: #111827 !important;
+}
+
+/* Underline Animation */
+.navbar-nav .nav-link::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 2px;
+    background: #eab308;
+
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s ease-in-out;
+}
+
+/* Hover Effect */
+.navbar-nav .nav-link:hover::after,
+.navbar-nav .nav-link.active::after{
+    transform: scaleX(1);
+}
+
+/* Button */
+.btn-live{
+    background: #0f172a;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: 0.3s ease;
+}
+
+.btn-live:hover{
+    background: #111827;
+}
+
+/* =========================
+   MOTION SECTION
+========================= */
+
+.motion-section{
+    background:#f3f4f6;
+    padding:120px 60px;
+    border-bottom:1px solid #d1d5db;
+}
+
+.motion-subtitle{
+    font-family:"Inter",sans-serif;
+    font-size:12px;
+    letter-spacing:4px;
+    color:#d97706;
+    margin-bottom:20px;
+    text-transform:uppercase;
+}
+
+.motion-title{
+    font-family:"Anton",sans-serif;
+    font-size:clamp(32px,6vw,90px);
+    line-height:.95;
+    color:#020c2b;
+    text-transform:uppercase;
+}
+
+.motion-text{
+    font-family:"Inter",sans-serif;
+    font-size:18px;
+    color:#4b5563;
+    margin-top:25px;
+    max-width:700px;
+    line-height:1.7;
+}
+
+/* =========================
+   GALLERY (RESPONSIVE GRID)
+========================= */
+
+.gallery{
+    width:100%;
+    max-width:1400px;
+    margin:60px auto;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:18px;
+    padding:0 20px;
+}
+
+.gallery-item{
+    width:100%;
+    aspect-ratio: 4 / 5;
+    overflow:hidden;
+    border-radius:12px;
+    cursor:pointer;
+}
+
+.gallery-item img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:0.4s;
+}
+
+.gallery-item:hover img{
+    transform:scale(1.05);
+}
+
+/* =========================
+   MODAL
+========================= */
+
+.modal{
+    display:none;
+    position:fixed;
+    inset:0;
+    z-index:9999;
+    background:rgba(0,0,0,0.92);
+    overflow-y:auto;
+    padding:20px;
+}
+
+.modal-content{
+    width:90%;
+    max-width:1100px;
+    margin:30px auto;
+    background:#fff;
+    border-radius:16px;
+    overflow:hidden;
+    display:flex;
+    align-items:stretch;
+}
+
+.modal-left{
+    width:50%;
+    height:600px;
+}
+
+.modal-left img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+}
+
+.modal-right{
+    width:50%;
+    padding:40px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+#modal-text h2{
+    font-size:48px;
+    margin-bottom:20px;
+    color:#001933;
+}
+
+#modal-text p{
+    font-size:18px;
+    line-height:1.8;
+    color:#555;
+}
+
+.modal-right h2{
+    font-family:"Anton",sans-serif;
+    font-size:34px;
+    margin-bottom:10px;
+    color:#001933;
+}
+
+.modal-right p{
+    font-size:16px;
+    line-height:1.7;
+    color:#555;
+}
+
+/* CLOSE BUTTON */
+.close{
+    position:fixed;
+    top:15px;
+    right:20px;
+    font-size:40px;
+    color:#fff;
+    cursor:pointer;
+    z-index:10000;
+}
+
+/* NAV BUTTONS */
+.nav-btn{
+    background:#111;
+    color:#fff;
+    border:none;
+    padding:10px 18px;
+    border-radius:6px;
+    cursor:pointer;
+    margin-top:15px;
+    margin-right:8px;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 992px){
+
+    .gallery{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .motion-section{
+        padding:90px 40px;
+    }
+
+
+    .modal-left,
+    .modal-right{
+        width:100%;
+    }
+
+    .modal-left{
+        height:400px;
+    }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+
+
+@media (max-width: 768px){
+
+    .gallery{
+        grid-template-columns:1fr;
+        padding:0 15px;
+    }
+
+    .motion-section{
+        padding:70px 20px;
+    }
+
+    .motion-text{
+        font-size:15px;
+    }
+
+    .modal-content{
+        flex-direction:column;
+        width:100%;
+        max-width:95%;
+    }
+
+    .modal-left,
+    .modal-right{
+        width:100%;
+    }
+
+    .modal-left{
+        height:auto;
+    }
+
+    .modal-left img{
+        width:100%;
+        height:350px;
+        object-fit:cover;
+        display:block;
+    }
+
+    .modal-right{
+        padding:20px;
+        text-align:center;
+    }
+
+    .modal-right h2{
+        font-size:28px;
+        line-height:1.1;
+    }
+
+    .modal-right p{
+        font-size:15px;
+        line-height:1.8;
+    }
+
+    .nav-btn{
+        width:100%;
+        margin-right:0;
+    }
+}
+
+@media (max-width:768px){
+
+    .modal-content{
+        display:flex;
+        max-width:95%;
+        margin:20px auto;
+    }
+
+    .modal-left,
+    .modal-right{
+        width:100% !important;
+    }
+
+    .modal-left img{
+        width:100%;
+        height:300px;
+        object-fit:cover;
+        display:block;
+    }
+
+    .modal-right{
+        padding:20px;
+    }
+
+    #modal-text h2{
+        font-size:32px;
+        line-height:1.1;
+        margin-bottom:15px;
+    }
+
+    #modal-text p{
+        font-size:15px;
+        line-height:1.8;
+    }
+
+    .nav-btn{
+        width:100%;
+        margin:8px 0;
+    }
+}
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 480px){
+
+    .motion-title{
+        font-size:32px;
+    }
+
+    .motion-subtitle{
+        font-size:10px;
+        letter-spacing:2px;
+    }
+
+    .close{
+        font-size:32px;
+        right:12px;
+    }
+}
+
+
+
+
+
+/* ==========================
+   FOOTER
+========================== */
+
+.footer{
+    background: #000f2e;
+    padding: 90px 20px 40px;
+    color: #fff;
+    font-family: "Inter", sans-serif;
+}
+
+.footer-grid{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 60px;
+}
+
+.footer-logo{
+    font-family: "Anton", sans-serif;
+    font-size: 55px;
+    color: #fff;
+    margin-bottom: 25px;
+    line-height: 1;
+}
+
+.footer-box p{
+    color: #7c8597;
+    line-height: 1.8;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+.footer-box h4{
+    color: #f0b429;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.footer-box a{
+    display: block;
+    color: #6b7280;
+    text-decoration: none;
+    margin-bottom: 15px;
+    font-size: 18px;
+    transition: 0.3s ease;
+}
+
+.footer-box a:hover{
+    color: #ffffff;
+}
+
+/* ==========================
+   FOOTER BOTTOM
+========================== */
+
+.footer-bottom{
+    border-top: 1px solid rgba(255,255,255,0.1);
+    margin-top: 60px;
+    padding-top: 25px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-bottom p{
+    color: #7c8597;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.footer-links{
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.footer-links a{
+    color: #7c8597;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover{
+    color: #ffffff;
+}
+
+
+/* ==========================
+   LARGE TABLET
+========================== */
+
+@media (max-width: 992px){
+
+    .footer{
+        padding: 70px 20px 35px;
+    }
+
+    .footer-grid{
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+    }
+
+    .footer-logo{
+        font-size: 48px;
+    }
+
+    .footer-box a{
+        font-size: 16px;
+    }
+}
+
+
+/* ==========================
+   TABLET
+========================== */
+
+@media (max-width: 768px){
+
+    .footer-grid{
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px;
+    }
+
+    .footer-logo{
+        font-size: 42px;
+    }
+
+    .footer-bottom{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-links{
+        justify-content: center;
+    }
+}
+
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media (max-width: 576px){
+
+    .footer{
+        padding: 60px 15px 30px;
+    }
+
+    .footer-grid{
+        grid-template-columns: 1fr;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .footer-logo{
+        font-size: 38px;
+    }
+
+    .footer-box p{
+        font-size: 13px;
+        letter-spacing: 1px;
+    }
+
+    .footer-box h4{
+        margin-bottom: 15px;
+    }
+
+    .footer-box a{
+        font-size: 15px;
+        margin-bottom: 12px;
+    }
+
+    .footer-bottom{
+        margin-top: 40px;
+        padding-top: 20px;
+    }
+
+    .footer-bottom p{
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .footer-links{
+        gap: 15px;
+    }
+
+    .footer-links a{
+        margin: 0;
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+}
+
+
+/* ==========================
+   SMALL PHONES
+========================== */
+
+@media (max-width: 360px){
+
+    .footer-logo{
+        font-size: 30px;
+    }
+
+    .footer-box a{
+        font-size: 14px;
+    }
+
+    .footer-bottom p,
+    .footer-links a{
+        font-size: 9px;
+    }
+}

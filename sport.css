@@ -1,0 +1,503 @@
+ @import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+ 
+  /* Navbar */
+.navbar{
+    padding: 18px 0;
+    border-top: 2px solid #1f2937;
+  background: rgba(255,255,255,0.90);
+
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    border-bottom: 1px solid rgba(0,0,0,0.08);
+
+    z-index: 1000;
+}
+
+/* Logo */
+.navbar-brand{
+    font-family: "Anton", sans-serif;
+    font-size: 34px;
+    color: #0f172a !important;
+    letter-spacing: 1px;
+}
+
+/* Nav Links */
+.navbar-nav .nav-link{
+    position: relative;
+    color: #6b7280 !important;
+    font-family: "Inter", sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin: 0 12px;
+    padding-bottom: 8px;
+    transition: 0.3s ease;
+}
+
+/* Active Link */
+.navbar-nav .nav-link.active{
+    color: #111827 !important;
+}
+
+/* Underline Animation */
+.navbar-nav .nav-link::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 2px;
+    background: #eab308;
+
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s ease-in-out;
+}
+
+/* Hover Effect */
+.navbar-nav .nav-link:hover::after,
+.navbar-nav .nav-link.active::after{
+    transform: scaleX(1);
+}
+
+/* Button */
+.btn-live{
+    background: #0f172a;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: 0.3s ease;
+}
+
+.btn-live:hover{
+    background: #111827;
+}
+
+
+.motion-section{
+    background:#f3f4f6;
+    padding:120px 60px;
+    border-bottom:1px solid #d1d5db;
+}
+
+/* SMALL TEXT */
+.motion-subtitle{
+    font-family:"Inter",sans-serif;
+    font-size:12px;
+    letter-spacing:4px;
+    color:#d97706;
+    margin-bottom:25px;
+    text-transform:uppercase;
+    padding-top:70px;
+}
+
+/* BIG TITLE */
+.motion-title{
+    font-family:"Anton",sans-serif;
+    font-size:70px;
+    line-height:0.9;
+    color:#020c2b;
+    margin:0;
+    letter-spacing:-3px;
+    text-transform:uppercase;
+}
+
+/* DESCRIPTION */
+.motion-text{
+    font-family:"Inter",sans-serif;
+    font-size:18px;
+    color:#4b5563;
+    margin-top:35px;
+    max-width:700px;
+    line-height:1.6;
+}
+
+/* ==========================
+   LARGE TABLETS
+========================== */
+
+@media (max-width:992px){
+
+    .motion-section{
+        padding:100px 40px;
+    }
+
+    .motion-title{
+        font-size:56px;
+        letter-spacing:-2px;
+    }
+
+    .motion-text{
+        font-size:17px;
+        max-width:600px;
+    }
+}
+
+/* ==========================
+   TABLETS
+========================== */
+
+@media (max-width:768px){
+
+    .motion-section{
+        padding:80px 30px;
+    }
+
+    .motion-subtitle{
+        padding-top:30px;
+        letter-spacing:3px;
+    }
+
+    .motion-title{
+        font-size:44px;
+        line-height:1;
+        letter-spacing:-1px;
+    }
+
+    .motion-text{
+        font-size:16px;
+        max-width:100%;
+        margin-top:25px;
+    }
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media (max-width:480px){
+
+    .motion-section{
+        padding:60px 20px;
+    }
+
+    .motion-subtitle{
+        font-size:11px;
+        letter-spacing:2px;
+        margin-bottom:15px;
+        padding-top:20px;
+    }
+
+    .motion-title{
+        font-size:34px;
+        line-height:1;
+        letter-spacing:0;
+    }
+
+    .motion-text{
+        font-size:15px;
+        line-height:1.7;
+        margin-top:20px;
+    }
+}
+
+/* ==========================
+   VERY SMALL DEVICES
+========================== */
+
+@media (max-width:320px){
+
+    .motion-title{
+        font-size:28px;
+    }
+
+    .motion-text{
+        font-size:14px;
+    }
+}
+
+.stats{
+    background: #f3f4f6;
+    padding-top: 70px;
+    padding-left: 60px;
+    border-bottom: 1px solid #d1d5db;
+}
+
+.motion-titles{
+    font-family: "Anton", sans-serif;
+    font-size: 30px;
+    line-height: 0.9;
+    color: #020c2b;
+    margin: 0;
+    letter-spacing: -3px;
+    text-transform: uppercase;
+}
+
+    /* Sport Card with Advanced Hover */
+    .sport-card {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 20px;
+      overflow: hidden;
+      position: relative;
+      transition: all 0.4s ease;
+    }
+
+    .sport-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(0, 129, 200, 0.4), transparent);
+      transition: 0.5s;
+    }
+
+    .sport-card:hover::before {
+      left: 100%;
+    }
+
+    .sport-card:hover {
+      transform: translateY(-20px) scale(1.03);
+      box-shadow: 0 25px 50px rgba(99, 103, 105, 0.6);
+    }
+
+    .sport-card img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      transition: 0.6s;
+    }
+
+    .sport-card:hover img {
+      transform: scale(1.15) rotate(2deg);
+      filter: brightness(1.2);
+    }
+
+    .sport-card .content {
+      padding: 25px;
+      position: relative;
+      z-index: 2;
+    }
+
+    /* Tilt Effect on Mouse Move */
+    .tilt-card {
+      transform-style: preserve-3d;
+      transition: transform 0.1s ease;
+    }
+/* ==========================
+   FOOTER
+========================== */
+
+.footer{
+    background: #000f2e;
+    padding: 90px 20px 40px;
+    color: #fff;
+    font-family: "Inter", sans-serif;
+}
+
+.footer-grid{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 60px;
+}
+
+.footer-logo{
+    font-family: "Anton", sans-serif;
+    font-size: 55px;
+    color: #fff;
+    margin-bottom: 25px;
+    line-height: 1;
+}
+
+.footer-box p{
+    color: #7c8597;
+    line-height: 1.8;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+.footer-box h4{
+    color: #f0b429;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.footer-box a{
+    display: block;
+    color: #6b7280;
+    text-decoration: none;
+    margin-bottom: 15px;
+    font-size: 18px;
+    transition: 0.3s ease;
+}
+
+.footer-box a:hover{
+    color: #ffffff;
+}
+
+/* ==========================
+   FOOTER BOTTOM
+========================== */
+
+.footer-bottom{
+    border-top: 1px solid rgba(255,255,255,0.1);
+    margin-top: 60px;
+    padding-top: 25px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-bottom p{
+    color: #7c8597;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.footer-links{
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.footer-links a{
+    color: #7c8597;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover{
+    color: #ffffff;
+}
+
+
+/* ==========================
+   LARGE TABLET
+========================== */
+
+@media (max-width: 992px){
+
+    .footer{
+        padding: 70px 20px 35px;
+    }
+
+    .footer-grid{
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+    }
+
+    .footer-logo{
+        font-size: 48px;
+    }
+
+    .footer-box a{
+        font-size: 16px;
+    }
+}
+
+
+/* ==========================
+   TABLET
+========================== */
+
+@media (max-width: 768px){
+
+    .footer-grid{
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px;
+    }
+
+    .footer-logo{
+        font-size: 42px;
+    }
+
+    .footer-bottom{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-links{
+        justify-content: center;
+    }
+}
+
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media (max-width: 576px){
+
+    .footer{
+        padding: 60px 15px 30px;
+    }
+
+    .footer-grid{
+        grid-template-columns: 1fr;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .footer-logo{
+        font-size: 38px;
+    }
+
+    .footer-box p{
+        font-size: 13px;
+        letter-spacing: 1px;
+    }
+
+    .footer-box h4{
+        margin-bottom: 15px;
+    }
+
+    .footer-box a{
+        font-size: 15px;
+        margin-bottom: 12px;
+    }
+
+    .footer-bottom{
+        margin-top: 40px;
+        padding-top: 20px;
+    }
+
+    .footer-bottom p{
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .footer-links{
+        gap: 15px;
+    }
+
+    .footer-links a{
+        margin: 0;
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+}
+
+
+/* ==========================
+   SMALL PHONES
+========================== */
+
+@media (max-width: 360px){
+
+    .footer-logo{
+        font-size: 30px;
+    }
+
+    .footer-box a{
+        font-size: 14px;
+    }
+
+    .footer-bottom p,
+    .footer-links a{
+        font-size: 9px;
+    }
+}

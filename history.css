@@ -1,0 +1,403 @@
+/* Navbar */
+.navbar{
+    padding: 18px 0;
+    border-top: 2px solid #1f2937;
+  background: rgba(255,255,255,0.90);
+
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    border-bottom: 1px solid rgba(0,0,0,0.08);
+
+    z-index: 1000;
+}
+
+/* Logo */
+.navbar-brand{
+    font-family: "Anton", sans-serif;
+    font-size: 34px;
+    color: #0f172a !important;
+    letter-spacing: 1px;
+}
+
+/* Nav Links */
+.navbar-nav .nav-link{
+    position: relative;
+    color: #6b7280 !important;
+    font-family: "Inter", sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin: 0 12px;
+    padding-bottom: 8px;
+    transition: 0.3s ease;
+}
+
+/* Active Link */
+.navbar-nav .nav-link.active{
+    color: #111827 !important;
+}
+
+/* Underline Animation */
+.navbar-nav .nav-link::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 2px;
+    background: #eab308;
+
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s ease-in-out;
+}
+
+/* Hover Effect */
+.navbar-nav .nav-link:hover::after,
+.navbar-nav .nav-link.active::after{
+    transform: scaleX(1);
+}
+
+/* Button */
+.btn-live{
+    background: #0f172a;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: 0.3s ease;
+}
+
+.btn-live:hover{
+    background: #111827;
+}
+
+
+
+
+
+
+
+  body {
+    font-family: 'Montserrat', sans-serif;
+    overflow-x: hidden;
+  }
+
+  /* Hero Section */
+  .hero {
+    background: #f8f9fa;
+    padding: 100px 0 80px;
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+  }
+  
+  .hero .label {
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+    font-weight: 600;
+    color: #6c757d;
+    text-transform: uppercase;
+  }
+  
+  .hero h1 {
+    font-family: 'Anton', sans-serif;
+    font-size: clamp(3rem, 8vw, 6rem);
+    font-weight: 400;
+    line-height: 1.1;
+    color: #04123b;
+    margin: 20px 0;
+    letter-spacing: -2px;
+  }
+  
+  .hero p {
+    font-size: 1.1rem;
+    color: #495057;
+    max-width: 600px;
+    line-height: 1.6;
+  }
+
+  /* Timeline Section */
+  .timeline {
+    background: linear-gradient(180deg, #1a1a1a 0%, #0d1b2a 100%);
+    color: #fff;
+    padding: 80px 0;
+  }
+  
+  .timeline-item {
+    padding: 40px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.6s ease;
+  }
+  
+  .timeline-item.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  
+  .timeline-item:last-child {
+    border-bottom: none;
+  }
+  
+  .year {
+    font-family: 'Anton', sans-serif;
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    color: #f4c430;
+    font-weight: 400;
+  }
+  
+  .location {
+    font-weight: 600;
+    font-size: 0.95rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #e9ecef;
+  }
+  
+  .description {
+    font-size: 1rem;
+    color: #ced4da;
+    line-height: 1.7;
+  }
+
+  @media (max-width: 768px) {
+    .hero {
+      padding: 60px 0 50px;
+    }
+    .timeline-item {
+      text-align: center;
+    }
+    .year {
+      margin-bottom: 10px;
+    }
+  }
+
+
+
+
+
+ /* ==========================
+   FOOTER
+========================== */
+
+.footer{
+    background: #000f2e;
+    padding: 90px 20px 40px;
+    color: #fff;
+    font-family: "Inter", sans-serif;
+}
+
+.footer-grid{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 60px;
+}
+
+.footer-logo{
+    font-family: "Anton", sans-serif;
+    font-size: 55px;
+    color: #fff;
+    margin-bottom: 25px;
+    line-height: 1;
+}
+
+.footer-box p{
+    color: #7c8597;
+    line-height: 1.8;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+.footer-box h4{
+    color: #f0b429;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.footer-box a{
+    display: block;
+    color: #6b7280;
+    text-decoration: none;
+    margin-bottom: 15px;
+    font-size: 18px;
+    transition: 0.3s ease;
+}
+
+.footer-box a:hover{
+    color: #ffffff;
+}
+
+/* ==========================
+   FOOTER BOTTOM
+========================== */
+
+.footer-bottom{
+    border-top: 1px solid rgba(255,255,255,0.1);
+    margin-top: 60px;
+    padding-top: 25px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-bottom p{
+    color: #7c8597;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.footer-links{
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.footer-links a{
+    color: #7c8597;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover{
+    color: #ffffff;
+}
+
+
+/* ==========================
+   LARGE TABLET
+========================== */
+
+@media (max-width: 992px){
+
+    .footer{
+        padding: 70px 20px 35px;
+    }
+
+    .footer-grid{
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+    }
+
+    .footer-logo{
+        font-size: 48px;
+    }
+
+    .footer-box a{
+        font-size: 16px;
+    }
+}
+
+
+/* ==========================
+   TABLET
+========================== */
+
+@media (max-width: 768px){
+
+    .footer-grid{
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px;
+    }
+
+    .footer-logo{
+        font-size: 42px;
+    }
+
+    .footer-bottom{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-links{
+        justify-content: center;
+    }
+}
+
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media (max-width: 576px){
+
+    .footer{
+        padding: 60px 15px 30px;
+    }
+
+    .footer-grid{
+        grid-template-columns: 1fr;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .footer-logo{
+        font-size: 38px;
+    }
+
+    .footer-box p{
+        font-size: 13px;
+        letter-spacing: 1px;
+    }
+
+    .footer-box h4{
+        margin-bottom: 15px;
+    }
+
+    .footer-box a{
+        font-size: 15px;
+        margin-bottom: 12px;
+    }
+
+    .footer-bottom{
+        margin-top: 40px;
+        padding-top: 20px;
+    }
+
+    .footer-bottom p{
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .footer-links{
+        gap: 15px;
+    }
+
+    .footer-links a{
+        margin: 0;
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+}
+
+
+/* ==========================
+   SMALL PHONES
+========================== */
+
+@media (max-width: 360px){
+
+    .footer-logo{
+        font-size: 30px;
+    }
+
+    .footer-box a{
+        font-size: 14px;
+    }
+
+    .footer-bottom p,
+    .footer-links a{
+        font-size: 9px;
+    }
+}
